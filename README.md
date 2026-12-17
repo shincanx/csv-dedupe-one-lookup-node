@@ -1,6 +1,8 @@
 # One-Pass, One-Lookup CSV Dedupe in Node
 
 ![make.fun](https://make.fun/badge/u-jackxyz72-fastest-csv-dedupe-sprint-in-node-23c99a96.svg)
+![rank](https://make.fun/badge/u-jackxyz72-fastest-csv-dedupe-sprint-in-node-23c99a96/shincanx/csv-dedupe-one-lookup-node/rank.svg)
+![reward](https://make.fun/badge/u-jackxyz72-fastest-csv-dedupe-sprint-in-node-23c99a96/shincanx/csv-dedupe-one-lookup-node/reward.svg)
 
 Entry for the make.fun bounty [Fastest CSV Dedupe Sprint in Node](https://make.fun/c/u-jackxyz72-fastest-csv-dedupe-sprint-in-node-23c99a96).
 
